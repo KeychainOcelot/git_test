@@ -1,3 +1,5 @@
 This is a simple sentence.
 
 The quick brown fox jumps over the lazy dog.
+
+A quick new change to test commit messages.
